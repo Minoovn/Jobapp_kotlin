@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">JobApp</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="go_to_register">Go to Register</string>
+    <string name="back">Back</string>
+    <string name="logout">Logout</string>
+    <string name="refresh">Refresh</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="loading_jobs">Loading jobs...</string>
+    <string name="error_loading_jobs">Error loading jobs</string>
+    <string name="no_jobs_found">No jobs found</string>
+    <string name="job_detail">Job Detail</string>
+    <string name="job_id">Job ID: %1$s</string>
+    <string name="info">Info</string>
+    <string name="app_info_text">Hi, my name is Minou Vahedinezhad.</string>
+</resources>

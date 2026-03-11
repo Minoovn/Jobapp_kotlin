@@ -1,0 +1,7 @@
+<resources>
+    <color name="primaryBlue">#1565C0</color>
+    <color name="secondaryBlue">#42A5F5</color>
+    <color name="backgroundLight">#F5F9FF</color>
+    <color name="cardWhite">#FFFFFF</color>
+    <color name="textDark">#1A1A1A</color>
+</resources>
